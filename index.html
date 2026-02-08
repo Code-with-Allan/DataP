@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Power BI Quant Dashboard Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Power BI Toolkit</p>
+        <h1>Quantitative Dashboard Builder</h1>
+        <p class="subtitle">
+          Follow a production-ready workflow for modeling, DAX, visuals, and publishing in Power BI.
+        </p>
+      </div>
+      <div class="header-actions">
+        <label class="search">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Filter steps or keywords" />
+        </label>
+        <button id="resetProgress" type="button">Reset progress</button>
+      </div>
+    </header>
+
+    <main class="app-body">
+      <aside class="sidebar">
+        <h2>Steps</h2>
+        <ul id="stepList" class="step-list" aria-label="Step list"></ul>
+      </aside>
+
+      <section class="content">
+        <div id="stepContent" class="step-content" aria-live="polite"></div>
+        <div class="footer">
+          <p>Tip: Check off each step as you build. Progress is saved locally in your browser.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
